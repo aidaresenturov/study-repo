@@ -1,6 +1,6 @@
-# My Awesome Project
+# study-repo
 
-## My Project Plan
+## My Awesome Project
 
 - Intialize the project repository
 - Add the main feature
